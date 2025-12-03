@@ -1,0 +1,96 @@
+1  git --version
+    2  git cofig-list
+    3  git config-list
+    4  q
+    5  mkdir
+    6  clear
+    7  git config -list
+    8  git config --list
+    9  user.name=AnshikaThakur
+   10  user.name=AnshikaThakur
+   11  git config --global user.name "Anshika Thakur"
+   12  git config --global user.email "anshikathakur893@gmail.com"
+   13  git config --global user.email
+   14  git config --global user.name
+   15  git config --globa user.name"Anshika Thakur"
+   16  git config --globa user.name "Anshika Thakur"
+   17  git config --globa user.email "anshikathakur893@gmail.com"
+   18  git config --list
+   19  https://github.com/Anshika-thaku/Cloudlink-2.git
+   20  git clone https://github.com/Anshika-thaku/Cloudlink-2.git
+   21  cd Cloudlink-2
+   22  mkdir -p .github/workflows
+   23  nano .github/workflows/main.yml
+   24  git add .
+   25  git commit -m "Add GitHub Actions workflow"
+   26  git push origin main
+   27  ls
+   28  terraform version
+   29  cd Documents/
+   30  mkdir terraform
+   31  cd terraform
+   32  ls
+   33  mkdir dir1
+   34  ls
+   35  cd dir1
+   36  ls
+   37  clear
+   38  vi file1.tf
+   39  ls -a
+   40  terraform init
+   41  vi file1.tf
+   42  terraform init
+   43  terraform initCclr
+   44  ls -a
+   45  cat
+   46  cat .terraform.lock.hcl
+   47  la -a
+   48  ls -a
+   49  cd .terraform/
+   50  ls
+   51  cd providers/registry.terraform.io/hashicorp/aws/6.3.0/wi
+   52  ls
+   53  cd ../../../
+   54  cd ../../../,,
+   55  cd ../../../,,../
+   56  cd ../../../../../../../
+   57  cd documents
+   58  cdterraform
+   59  cd Documents
+   60  cd providers/registry.terraform.io/hashicorp/aws/6.3.0/windows_386/
+   61  cd..
+   62  cd ../
+   63  cd Documents/terraform
+   64  cd dir1
+   65  vi file1.tf
+   66  ls
+   67   date
+   68  terraform version
+   69  terraform plan
+   70  ls -la
+   71  git init
+   72  git status
+   73  ls
+   74  git status
+   75  git status
+   76  git add testing,py
+   77  git add testing.py
+   78  git status
+   79  git rm --cached
+   80  git status
+   81  git rm --cached testing.py
+   82  git status
+   83  git add.
+   84  git status
+   85  git add .
+   86  git status
+   87  git status
+   88  git commit -m "added testing files"
+   89  git status
+   90  rm testing.py
+   91  ls
+   92  git status
+   93  git restore testing,py
+   94  git restore testing.py
+   95  git status
+   96  history
